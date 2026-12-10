@@ -3,899 +3,1144 @@
 
 <head>
   <meta charset="UTF-8" />
-  <script>
-    function setTheme() {
-      if (
-        localStorage.theme === "dark" ||
-        (!("theme" in localStorage) &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches)
-      ) {
-        document.documentElement.classList.add("dark");
-      } else {
-        document.documentElement.classList.remove("dark");
-      }
-    }
-    setTheme();
-  </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Asher T Chiwashira - Full Stack Developer & DevOps Engineer
-  </title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: "#0EA5E9",
-            secondary: "#4B5563",
-          },
-          borderRadius: {
-            none: "0px",
-            sm: "4px",
-            DEFAULT: "8px",
-            md: "12px",
-            lg: "16px",
-            xl: "20px",
-            "2xl": "24px",
-            "3xl": "32px",
-            full: "9999px",
-            button: "8px",
-          },
-        },
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asher T. Chiwashira | Software Developer &amp; Database Administrator, Zimbabwe</title>
+  <meta name="description" content="Asher Takudzwa Chiwashira is a software developer and database administrator in Zimbabwe, building web platforms, point-of-sale systems and institutional software with React, Next.js, TypeScript and MySQL." />
+  <meta name="author" content="Asher Takudzwa Chiwashira" />
+  <meta name="keywords" content="Asher Chiwashira, software developer Zimbabwe, database administrator, full stack developer, Next.js, React, TypeScript, MySQL, POS system, Masvingo" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#faf8f4" />
+  <link rel="canonical" href="https://tkdzw.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Asher T. Chiwashira" />
+  <meta property="og:title" content="Asher T. Chiwashira | Software Developer &amp; Database Administrator, Zimbabwe" />
+  <meta property="og:description" content="Web platforms, point-of-sale systems and institutional software, built and run end to end." />
+  <meta property="og:url" content="https://tkdzw.github.io/" />
+  <meta property="og:image" content="https://tkdzw.github.io/assets/imgs/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Asher T. Chiwashira, Software Developer and Database Administrator" />
+  <meta property="og:locale" content="en_ZW" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Asher T. Chiwashira | Software Developer &amp; Database Administrator, Zimbabwe" />
+  <meta name="twitter:description" content="Web platforms, point-of-sale systems and institutional software, built and run end to end." />
+  <meta name="twitter:image" content="https://tkdzw.github.io/assets/imgs/og-image.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" href="./assets/imgs/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="./assets/imgs/icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="./assets/imgs/apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://tkdzw.github.io/#asher",
+        "name": "Asher Takudzwa Chiwashira",
+        "alternateName": "Asher T. Chiwashira",
+        "url": "https://tkdzw.github.io/",
+        "image": "https://tkdzw.github.io/assets/imgs/asher-hero.jpg",
+        "jobTitle": "Software Developer and Database Administrator",
+        "description": "Asher Takudzwa Chiwashira is a software developer and database administrator in Zimbabwe, building web platforms, point-of-sale systems and institutional software with React, Next.js, TypeScript and MySQL.",
+        "address": { "@type": "PostalAddress", "addressCountry": "ZW" },
+        "worksFor": { "@type": "CollegeOrUniversity", "name": "Reformed Church University", "address": { "@type": "PostalAddress", "addressLocality": "Masvingo", "addressCountry": "ZW" } },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "National University of Science and Technology", "address": { "@type": "PostalAddress", "addressLocality": "Bulawayo", "addressCountry": "ZW" } },
+        "knowsAbout": ["Web development", "React", "Next.js", "TypeScript", "MySQL", "PostgreSQL", "Database administration", "Docker", "Linux server administration"],
+        "sameAs": ["https://github.com/tkdzw"]
       },
-    };
+      {
+        "@type": "WebSite",
+        "@id": "https://tkdzw.github.io/#website",
+        "url": "https://tkdzw.github.io/",
+        "name": "Asher T. Chiwashira",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://tkdzw.github.io/#asher" }
+      }
+    ]
+  }
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="icon" href="./assets/imgs/favicon.png" type="image/png" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet" />
   <style>
-    :where([class^="ri-"])::before {
-      content: "\f3c2";
+    :root {
+      --bg: #faf8f4;
+      --surface: #ffffff;
+      --tint: #f3efe8;
+      --ink: #1d1c1a;
+      --muted: #6a665e;
+      --line: #e6e1d7;
+      --accent: #2c5b4e;
+      --accent-soft: #e4eee9;
+      --live: #2c7a52;
+      --wip: #a8691f;
+      --radius: 14px;
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
     }
 
     body {
-      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .project-card:hover .project-overlay {
-      opacity: 1;
+    img {
+      max-width: 100%;
+      display: block;
     }
 
-    .social-icon:hover {
+    a {
+      color: inherit;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* ---------- Nav ---------- */
+    header.nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 248, 244, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .brand img {
+      width: 36px;
+      height: 36px;
+      margin-right: 10px;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-links a.cta {
+      color: var(--ink);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      padding: 7px 16px;
+      border-radius: 999px;
+    }
+
+    .nav-links a.cta:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+      color: var(--ink);
+    }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      padding: 88px 0 72px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+      margin: 0 0 20px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(2.5rem, 5.4vw, 4rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 0 0 24px;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .lede {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 34em;
+      margin: 0 0 32px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid var(--ink);
+      transition: transform 0.2s, background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .btn.primary {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .btn.primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn.ghost {
+      background: transparent;
+      border-color: var(--line);
+    }
+
+    .btn.ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .portrait {
+      position: relative;
+    }
+
+    .portrait img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: 50% 30%;
+      border-radius: 200px 200px 24px 24px;
+      background: var(--tint);
+    }
+
+    .portrait::after {
+      content: "";
+      position: absolute;
+      inset: 14px -14px -14px 14px;
+      border: 1px solid var(--line);
+      border-radius: 200px 200px 24px 24px;
+      z-index: -1;
+    }
+
+    .facts {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 48px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+
+    .fact b {
+      display: block;
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .fact span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* ---------- Sections ---------- */
+    section {
+      padding: 80px 0;
+    }
+
+    section.alt {
+      background: var(--tint);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3.4vw, 2.5rem);
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    .sec-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 30em;
+    }
+
+    h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 1.35rem;
+      line-height: 1.25;
+      margin: 0;
+    }
+
+    /* ---------- Projects ---------- */
+    .group-label {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 18px;
+      font-weight: 500;
+    }
+
+    .group-label:not(:first-of-type) {
+      margin-top: 48px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+    }
+
+    .card:hover {
+      border-color: #cfc8ba;
+      box-shadow: 0 10px 30px -18px rgba(40, 35, 25, 0.35);
       transform: translateY(-2px);
     }
 
-    /* Responsive text sizes */
-    @media (max-width: 640px) {
-      h1 {
-        font-size: 2.5rem !important;
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    .status::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--muted);
+    }
+
+    .status.live {
+      color: var(--live);
+    }
+
+    .status.live::before {
+      background: var(--live);
+      box-shadow: 0 0 0 3px rgba(44, 122, 82, 0.16);
+    }
+
+    .status.wip {
+      color: var(--wip);
+    }
+
+    .status.wip::before {
+      background: var(--wip);
+    }
+
+    .kind {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 2px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tags li {
+      font-size: 0.76rem;
+      padding: 3px 10px;
+      background: var(--tint);
+      border-radius: 999px;
+      color: #4d4a43;
+    }
+
+    .card .link {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--accent);
+      text-decoration: none;
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .card .link:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .card .note {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 0.85rem;
+      color: #9a958a;
+    }
+
+    /* ---------- Skills ---------- */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 36px 28px;
+    }
+
+    .skill h3 {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .skill ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .skill li {
+      padding: 3px 0;
+    }
+
+    .also {
+      margin-top: 44px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .also b {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* ---------- Journey ---------- */
+    .timeline {
+      display: grid;
+      gap: 0;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 32px;
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .row:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .when {
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 4px;
+    }
+
+    .row h3 {
+      margin-bottom: 4px;
+    }
+
+    .row .org {
+      color: var(--accent);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .row ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .row li {
+      margin: 4px 0;
+    }
+
+    /* ---------- Contact ---------- */
+    #contact {
+      position: relative;
+      overflow: hidden;
+      padding: 120px 0;
+      background: #f3efe8 url("./assets/imgs/at-work.jpg") center 40% / cover no-repeat;
+      border-top: 1px solid var(--line);
+    }
+
+    #contact::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(250, 248, 244, 0.93) 0%, rgba(250, 248, 244, 0.86) 50%, rgba(250, 248, 244, 0.93) 100%);
+    }
+
+    #contact .wrap {
+      position: relative;
+    }
+
+    .contact {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid rgba(230, 225, 215, 0.9);
+      border-radius: 24px;
+      padding: 56px 40px;
+    }
+
+    @media (max-width: 720px) {
+      #contact { padding: 72px 0; }
+      .contact { padding: 40px 22px; }
+    }
+
+    .contact {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .contact h2 {
+      margin-bottom: 18px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin: 0 0 32px;
+    }
+
+    .mail {
+      font-family: var(--serif);
+      font-size: clamp(1.3rem, 3.4vw, 1.9rem);
+      text-decoration: none;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 2px;
+      word-break: break-all;
+    }
+
+    .mail:hover {
+      color: var(--accent);
+    }
+
+    .contact .btn-row {
+      justify-content: center;
+      margin-top: 36px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .foot-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .foot-brand img {
+      width: 22px;
+      height: 22px;
+      opacity: 0.8;
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* ---------- Reveal ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
       }
 
-      h2 {
-        font-size: 2rem !important;
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
       }
 
-      h3 {
-        font-size: 1.5rem !important;
-      }
-
-      p {
-        font-size: 1rem !important;
+      .card,
+      .btn {
+        transition: none;
       }
     }
 
-    /* Custom scrollbar for desktop */
-    @media (min-width: 768px) {
-      ::-webkit-scrollbar {
-        width: 8px;
-        height: 8px;
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .skills {
+        grid-template-columns: repeat(2, 1fr);
       }
 
-      ::-webkit-scrollbar-track {
-        background: rgba(0, 0, 0, 0.1);
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
       }
 
-      ::-webkit-scrollbar-thumb {
-        background: rgba(14, 165, 233, 0.5);
-        border-radius: 4px;
+      .portrait {
+        max-width: 320px;
+        order: -1;
       }
 
-      ::-webkit-scrollbar-thumb:hover {
-        background: rgba(14, 165, 233, 0.7);
+      .hero {
+        padding-top: 48px;
       }
     }
 
-    /* Prevent horizontal scroll on mobile */
-    .overflow-x-hidden {
-      overflow-x: hidden;
+    @media (max-width: 720px) {
+      .wrap {
+        padding: 0 20px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .row {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+
+      .menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+        padding: 8px 20px 16px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 12px 0;
+        width: 100%;
+      }
+
+      .nav-links a.cta {
+        margin-top: 8px;
+        text-align: center;
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .skills {
+        grid-template-columns: 1fr;
+      }
+
+      .facts {
+        gap: 28px;
+      }
     }
   </style>
 </head>
 
-<body
-  class="bg-gray-900 dark:bg-gray-900 bg-white min-h-screen text-gray-900 dark:text-gray-100 transition-colors duration-300">
-  <button id="themeToggle"
-    class="fixed top-4 right-4 z-50 w-10 h-10 flex items-center justify-center bg-gray-800 dark:bg-gray-700 rounded-lg hover:bg-gray-700 dark:hover:bg-gray-600 transition-colors">
-    <i class="ri-sun-line dark:hidden text-white"></i>
-    <i class="ri-moon-line hidden dark:block text-white"></i>
-  </button>
-  <nav
-    class="fixed top-0 left-0 right-0 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md z-50 border-b border-gray-200 dark:border-gray-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="flex items-center justify-between h-16">
-        <div class="text-2xl font-bold text-primary">AC</div>
-        <div class="hidden md:flex items-center space-x-8">
-          <a href="#home" class="text-gray-300 hover:text-primary transition-colors">Home</a>
-          <a href="#skills" class="text-gray-300 hover:text-primary transition-colors">Skills</a>
-          <a href="#projects" class="text-gray-300 hover:text-primary transition-colors">Projects</a>
-          <a href="#contact" class="text-gray-300 hover:text-primary transition-colors">Contact</a>
-        </div>
-        <button class="md:hidden w-10 h-10 flex items-center justify-center" id="mobileMenuButton">
-          <i class="ri-menu-line text-2xl text-gray-300"></i>
-        </button>
-      </div>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand"><img src="./assets/imgs/logo.png" alt="" width="36" height="36" />Asher Chiwashira<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact" class="cta">Get in touch</a>
+      </nav>
     </div>
-    <div class="hidden md:hidden bg-gray-900 border-b border-gray-800" id="mobileMenu">
-      <div class="px-4 py-2 space-y-2">
-        <a href="#home" class="block text-gray-300 hover:text-primary transition-colors py-2">Home</a>
-        <a href="#skills" class="block text-gray-300 hover:text-primary transition-colors py-2">Skills</a>
-        <a href="#projects" class="block text-gray-300 hover:text-primary transition-colors py-2">Projects</a>
-        <a href="#contact" class="block text-gray-300 hover:text-primary transition-colors py-2">Contact</a>
-      </div>
-    </div>
-  </nav>
-  <section id="home" class="pt-32 pb-20 relative overflow-hidden">
-    <div
-      class="absolute inset-0 bg-[url('https://public.readdy.ai/ai/img_res/b7f5922b87412552940dadfe84bf0031.jpg')] bg-cover opacity-10">
-    </div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative">
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
-        <div class="col-span-1 md:col-span-7">
-          <h1 class="text-5xl font-bold mb-6">Hi, I'm Asher T Chiwashira</h1>
-          <h2 class="text-2xl text-gray-400 mb-8">
-            Full Stack Developer & DevOps Engineer
-          </h2>
-          <p class="text-lg text-gray-400 mb-10 leading-relaxed">
-            Passionate about creating scalable web applications and exploring
-            the frontiers of AI technology. With 5+ years of experience in
-            full-stack development, I specialize in building robust solutions
-            that drive business growth.
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Software Developer &amp; Database Administrator</p>
+          <h1>I build and run software that <em>organisations rely on</em>.</h1>
+          <p class="lede">
+            I'm Asher, a developer based in Zimbabwe. I design the application, shape the database
+            behind it, and deploy and look after it in production, from university portals and
+            event platforms to a multi-tenant point-of-sale system.
           </p>
-          <div class="flex items-center space-x-6">
-            <button
-              class="bg-primary text-white px-8 py-3 !rounded-button font-medium hover:bg-primary/90 transition-colors cursor-pointer">
-              Download Resume
-            </button>
-            <button
-              class="border border-gray-200 px-8 py-3 !rounded-button font-medium hover:bg-gray-50 transition-colors cursor-pointer">
-              View Projects
-            </button>
+          <div class="btn-row">
+            <a href="#work" class="btn primary">See my work
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M6 13l6 6 6-6" />
+              </svg></a>
+            <a href="#contact" class="btn ghost">Get in touch</a>
+          </div>
+          <div class="facts">
+            <div class="fact"><b>Reformed Church University</b><span>Software Developer, Masvingo</span></div>
+            <div class="fact"><b>BSc (Hons) Computer Science</b><span>NUST, Upper Second, 2025</span></div>
           </div>
         </div>
-        <div class="col-span-1 md:col-span-5">
-          <img src="./assets/imgs/asher.jpg" alt="John Anderson"
-            class="w-3/4 mx-auto md:w-full h-auto rounded-full shadow-2xl" />
+        <div class="portrait">
+          <img src="./assets/imgs/asher-hero.jpg" alt="Portrait of Asher Chiwashira seated on a sofa" width="1100" height="1375" />
         </div>
       </div>
     </div>
-  </section>
-  <section id="skills" class="py-20 bg-gray-100 dark:bg-gray-800">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-16 text-center">
-        Technical Expertise
-      </h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-        <div
-          class="bg-gray-800 p-8 rounded-lg shadow-sm border border-gray-700 transition-all duration-300 hover:bg-gray-700 hover:border-primary hover:scale-105 hover:shadow-xl">
-          <div
-            class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6 transition-colors group-hover:bg-primary/20">
-            <i class="ri-code-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">Software Development</h3>
-          <ul class="space-y-4">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Full Stack Development</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Microservices Architecture</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Cloud Native Applications</span>
-            </li>
-          </ul>
+
+    <!-- Work -->
+    <section id="work" class="alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2>Selected work</h2>
+          <p>Platforms in production, and the ones I'm building now.</p>
         </div>
-        <div
-          class="bg-gray-800 p-8 rounded-lg shadow-sm border border-gray-700 transition-all duration-300 hover:bg-gray-700 hover:border-primary hover:scale-105 hover:shadow-xl">
-          <div
-            class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6 transition-colors group-hover:bg-primary/20">
-            <i class="ri-api-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">API Development</h3>
-          <ul class="space-y-4">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>RESTful APIs</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>GraphQL</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>API Gateway Integration</span>
-            </li>
-          </ul>
+
+        <p class="group-label reveal">Live &amp; delivered</p>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-top"><span class="status live">Live</span><span class="kind">Product</span></div>
+            <h3>OurMoment</h3>
+            <p>A shared memory space for weddings, birthdays and other events. Guests upload photos and video
+              from the browser, and RSVPs and event pages live in one place. Designed around WhatsApp, which is
+              how people in the region actually share.</p>
+            <ul class="tags">
+              <li>Next.js</li>
+              <li>ASP.NET Core</li>
+              <li>PostgreSQL</li>
+              <li>PWA</li>
+            </ul>
+            <a class="link" href="https://ourmoment.kuber.co.zw" target="_blank" rel="noopener">Visit ourmoment.kuber.co.zw
+              &#8599;</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="status live">Live</span><span class="kind">Company website</span></div>
+            <h3>Kuber Technologies</h3>
+            <p>The online home of Kuber Technologies, a Zimbabwean company offering websites, hosting, business
+              email and software for SMEs and corporates. I work on its platforms, branding and technical
+              content.</p>
+            <ul class="tags">
+              <li>Web</li>
+              <li>Hosting</li>
+              <li>Branding</li>
+            </ul>
+            <a class="link" href="https://www.kuber.co.zw" target="_blank" rel="noopener">Visit kuber.co.zw &#8599;</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="status live">Deployed</span><span class="kind">Institutional</span>
+            </div>
+            <h3>RCU Job Portal &amp; Online Application</h3>
+            <p>Vacancy listings with skill extraction, and an online student application system, built for Reformed
+              Church University. Deployed on a Linux VPS behind Nginx with automated releases.</p>
+            <ul class="tags">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>Prisma</li>
+              <li>MySQL</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <span class="note">Built for RCU. Access is institutional.</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="status live">Live</span><span class="kind">Client site</span>
+            </div>
+            <h3>Atomc Chickens</h3>
+            <p>Website for an exotic poultry breeder in Bulawayo with ZITF championship credentials. Breed
+              showcases, a photo gallery with lightbox and filtering, a blog, and an admin area for the owner.</p>
+            <ul class="tags">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Supabase</li>
+              <li>Tailwind</li>
+            </ul>
+            <a class="link" href="https://atomcchickens.co.zw" target="_blank" rel="noopener">Visit atomcchickens.co.zw &#8599;</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="status live">Live</span><span class="kind">Website</span></div>
+            <h3>Branding Hub</h3>
+            <p>Branding and printing for corporate clients, SMEs and government institutions across the continent. A full-service partner that grew from a small print shop, focused on quality at competitive prices.</p>
+            <ul class="tags">
+              <li>React</li>
+              <li>TypeScript</li>
+            </ul>
+            <a class="link" href="https://brandinghub.co.zw" target="_blank" rel="noopener">Visit brandinghub.co.zw &#8599;</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="status live">Live</span><span class="kind">Website</span></div>
+            <h3>Drift Solutions</h3>
+            <p>DRIFT People &amp; Management Solutions is a people and management advisory firm. Under the principle of &ldquo;Doing It Right First Time&rdquo;, it helps SMEs, mining companies, NGOs and corporates build compliant, efficient workplaces and labour-law-ready people systems.</p>
+            <ul class="tags">
+              <li>React</li>
+              <li>TypeScript</li>
+            </ul>
+            <a class="link" href="https://driftsolutions.co.zw" target="_blank" rel="noopener">Visit driftsolutions.co.zw &#8599;</a>
+          </article>
+
         </div>
-        <div
-          class="bg-gray-800 p-8 rounded-lg shadow-sm border border-gray-700 transition-all duration-300 hover:bg-gray-700 hover:border-primary hover:scale-105 hover:shadow-xl">
-          <div
-            class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6 transition-colors group-hover:bg-primary/20">
-            <i class="ri-cloud-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">DevOps</h3>
-          <ul class="space-y-4">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>CI/CD Pipeline</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Docker & Kubernetes</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Infrastructure as Code</span>
-            </li>
-          </ul>
-        </div>
-        <div
-          class="bg-gray-800 p-8 rounded-lg shadow-sm border border-gray-700 transition-all duration-300 hover:bg-gray-700 hover:border-primary hover:scale-105 hover:shadow-xl">
-          <div
-            class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6 transition-colors group-hover:bg-primary/20">
-            <i class="ri-database-2-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">Backend Development</h3>
-          <ul class="space-y-4">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Node.js & Python</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Database Design</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Server Architecture</span>
-            </li>
-          </ul>
+
+        <p class="group-label reveal">In progress</p>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-top"><span class="status wip">In development</span><span class="kind">SaaS</span></div>
+            <h3>Quber POS</h3>
+            <p>A multi-tenant point-of-sale platform for retailers in Zimbabwe, and the first module of the wider
+              Quber Suite. It works offline through power cuts and syncs safely when the connection returns,
+              with tenant isolation and role-based access built in.</p>
+            <ul class="tags">
+              <li>Next.js 15</li>
+              <li>Prisma</li>
+              <li>MySQL</li>
+              <li>Redis</li>
+              <li>Socket.IO</li>
+              <li>IndexedDB</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top"><span class="status wip">In development</span><span class="kind">Family project</span>
+            </div>
+            <h3>Chiwashira Family Tree</h3>
+            <p>An interactive family tree for the Chiwashira–Ziwenga family: tree and organogram views, profile
+              pages, relationship path-finding and automatic Shona kinship terms.</p>
+            <ul class="tags">
+              <li>Next.js</li>
+              <li>PostgreSQL</li>
+              <li>Prisma</li>
+              <li>Auth.js</li>
+            </ul>
+            <span class="note">Private to the family.</span>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
-  <section id="projects" class="py-20">
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-16 text-center">Featured Projects</h2>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="group relative rounded-lg overflow-hidden shadow-sm">
-          <img src="https://public.readdy.ai/ai/img_res/20757ad35c3890b3f59810233708f8ac.jpg" alt="Project 1"
-            class="w-full h-[300px] object-cover" />
-          <div
-            class="absolute inset-0 bg-primary/90 opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-between">
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2>What I work with</h2>
+          <p>The tools I reach for day to day, from the interface down to the server.</p>
+        </div>
+        <div class="skills reveal">
+          <div class="skill">
+            <h3>Frontend</h3>
+            <ul>
+              <li>React &amp; Next.js</li>
+              <li>TypeScript</li>
+              <li>Tailwind CSS</li>
+              <li>Progressive web apps</li>
+              <li>Offline-first interfaces</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Backend</h3>
+            <ul>
+              <li>Node.js &amp; Next.js APIs</li>
+              <li>Laravel (PHP)</li>
+              <li>ASP.NET Core &amp; .NET testing</li>
+              <li>Authentication &amp; RBAC</li>
+              <li>Secure coding</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Data</h3>
+            <ul>
+              <li>MySQL &amp; PostgreSQL</li>
+              <li>Prisma ORM</li>
+              <li>Schema design &amp; migrations</li>
+              <li>Backup &amp; recovery</li>
+              <li>Redis &amp; Supabase</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Deployment</h3>
+            <ul>
+              <li>Linux VPS administration</li>
+              <li>Docker &amp; Kubernetes</li>
+              <li>Nginx &amp; PM2</li>
+              <li>CI/CD with GitHub Actions</li>
+              <li>Microservices</li>
+            </ul>
+          </div>
+        </div>
+        <p class="also reveal"><b>Also comfortable with</b> &nbsp;networking and VPN setup, hardware troubleshooting,
+          and ERP support.</p>
+      </div>
+    </section>
+
+    <!-- Journey -->
+    <section id="journey" class="alt">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2>Journey</h2>
+          <p>Where I work now, and where I trained.</p>
+        </div>
+        <div class="timeline">
+          <div class="row reveal">
+            <div class="when">Present</div>
             <div>
-              <h3 class="text-xl font-semibold text-white mb-2">
-                Analytics Dashboard
-              </h3>
-              <p class="text-white/90">
-                A real-time analytics dashboard built with Angular and
-                Firebase, featuring interactive data visualization.
-              </p>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-white/20 rounded-full text-sm text-white">Angular</span>
-              <span class="px-3 py-1 bg-white/20 rounded-full text-sm text-white">Firebase</span>
-              <span class="px-3 py-1 bg-white/20 rounded-full text-sm text-white">D3.js</span>
+              <h3>Software Developer</h3>
+              <div class="org">Reformed Church University, Masvingo</div>
+              <ul>
+                <li>Build and deploy the university's web systems, including the job portal and the online student
+                  application.</li>
+                <li>Support the Hweva ERP, from examinations to fee adjustments.</li>
+                <li>Review and harden the existing ERP codebase for security and scalability.</li>
+              </ul>
             </div>
           </div>
-        </div>
-        <div class="group relative rounded-lg overflow-hidden shadow-sm">
-          <img src="https://public.readdy.ai/ai/img_res/3f4fe3c1c135efe11c4151173f8a260c.jpg" alt="Project 2"
-            class="w-full h-[300px] object-cover" />
-          <div
-            class="absolute inset-0 bg-primary/90 opacity-0 group-hover:opacity-100 transition-opacity p-6 flex flex-col justify-between">
+          <div class="row reveal">
+            <div class="when">Ongoing</div>
             <div>
-              <h3 class="text-xl font-semibold text-white mb-2">
-                E-commerce Platform
-              </h3>
-              <p class="text-white/90">
-                A full-featured e-commerce platform with real-time inventory
-                management and payment integration.
-              </p>
+              <h3>Technology &amp; product work</h3>
+              <div class="org">Kuber Technologies</div>
+              <ul>
+                <li>Developing the Quber Suite and OurMoment alongside the company's hosting and web services.</li>
+              </ul>
             </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 bg-white/20 rounded-full text-sm text-white">React</span>
-              <span class="px-3 py-1 bg-white/20 rounded-full text-sm text-white">Node.js</span>
-              <span class="px-3 py-1 bg-white/20 rounded-full text-sm text-white">Stripe</span>
+          </div>
+          <div class="row reveal">
+            <div class="when">Graduated October 2025</div>
+            <div>
+              <h3>BSc (Hons) Computer Science</h3>
+              <div class="org">National University of Science and Technology, Bulawayo</div>
+              <ul>
+                <li>Upper Second Class.</li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-  <section class="py-20 bg-gray-900 relative">
-    <div
-      class="absolute inset-0 bg-[url('https://public.readdy.ai/ai/img_res/9ce1672e82e10a10eab3400a6cf1bb45.jpg')] bg-cover bg-center opacity-30">
-    </div>
-    <div class="max-w-7xl mx-auto px-6 relative">
-      <h2 class="text-3xl font-bold mb-16 text-center">
-        Additional Technical Knowledge
-      </h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        <div
-          class="bg-gray-800/60 backdrop-blur-sm p-8 rounded-lg shadow-sm border border-gray-700/50 hover:bg-gray-700/70 transition-all duration-300">
-          <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
-            <i class="ri-computer-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">Computer Hardware</h3>
-          <ul class="space-y-3">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>System Architecture</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Hardware Troubleshooting</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>PC Building & Optimization</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Server Hardware Management</span>
-            </li>
-          </ul>
-        </div>
-        <div
-          class="bg-gray-800/60 backdrop-blur-sm p-8 rounded-lg shadow-sm border border-gray-700/50 hover:bg-gray-700/70 transition-all duration-300">
-          <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
-            <i class="ri-cloud-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">Hosting & Infrastructure</h3>
-          <ul class="space-y-3">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Cloud Platforms (AWS, GCP)</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Web Hosting Solutions</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Server Administration</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Domain Management</span>
-            </li>
-          </ul>
-        </div>
-        <div
-          class="bg-gray-800/60 backdrop-blur-sm p-8 rounded-lg shadow-sm border border-gray-700/50 hover:bg-gray-700/70 transition-all duration-300">
-          <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
-            <i class="ri-router-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">Networking</h3>
-          <ul class="space-y-3">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Network Architecture</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Security Protocols</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>VPN Configuration</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Firewall Management</span>
-            </li>
-          </ul>
-        </div>
-        <div
-          class="bg-gray-800/60 backdrop-blur-sm p-8 rounded-lg shadow-sm border border-gray-700/50 hover:bg-gray-700/70 transition-all duration-300">
-          <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
-            <i class="ri-shield-keyhole-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">Cybersecurity</h3>
-          <ul class="space-y-3">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Penetration Testing</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Security Auditing</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Threat Analysis</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Incident Response</span>
-            </li>
-          </ul>
-        </div>
-        <div
-          class="bg-gray-800/60 backdrop-blur-sm p-8 rounded-lg shadow-sm border border-gray-700/50 hover:bg-gray-700/70 transition-all duration-300">
-          <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
-            <i class="ri-database-2-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">Database Administration</h3>
-          <ul class="space-y-3">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Database Design</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Performance Tuning</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Backup & Recovery</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Data Migration</span>
-            </li>
-          </ul>
-        </div>
-        <div
-          class="bg-gray-800/60 backdrop-blur-sm p-8 rounded-lg shadow-sm border border-gray-700/50 hover:bg-gray-700/70 transition-all duration-300">
-          <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-6">
-            <i class="ri-terminal-box-line text-primary text-2xl"></i>
-          </div>
-          <h3 class="text-xl font-semibold mb-4">System Administration</h3>
-          <ul class="space-y-3">
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Linux/Unix Systems</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Shell Scripting</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>Process Automation</span>
-            </li>
-            <li class="flex items-center">
-              <i class="ri-checkbox-circle-line text-primary mr-2"></i>
-              <span>System Monitoring</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section id="contact" class="py-20 bg-gray-100 dark:bg-gray-800 relative overflow-hidden">
-    <div class="absolute inset-0 pointer-events-none">
-      <i class="ri-html5-line text-gray-700/10 text-6xl absolute floating-icon"
-        style="animation: float1 20s infinite linear;top:20px;left:10%;"></i>
-      <i class="ri-css3-line text-gray-700/10 text-7xl absolute floating-icon"
-        style="animation: float2 25s infinite linear;top:40px;right:15%;"></i>
-      <i class="ri-javascript-line text-gray-700/10 text-5xl absolute floating-icon"
-        style="animation: float3 22s infinite linear;bottom:32px;left:20%;"></i>
-      <i class="ri-reactjs-line text-gray-700/10 text-8xl absolute floating-icon"
-        style="animation: float4 28s infinite linear;top:33%;left:30%;"></i>
-      <i class="ri-vuejs-line text-gray-700/10 text-6xl absolute floating-icon"
-        style="animation: float5 24s infinite linear;bottom:40px;right:25%;"></i>
-      <i class="ri-angular-line text-gray-700/10 text-7xl absolute floating-icon"
-        style="animation: float6 26s infinite linear;top:25%;right:35%;"></i>
-      <i class="ri-nodejs-line text-gray-700/10 text-5xl absolute floating-icon"
-        style="animation: float7 23s infinite linear;bottom:20px;left:40%;"></i>
-      <i class="ri-python-line text-gray-700/10 text-6xl absolute floating-icon"
-        style="animation: float8 27s infinite linear;top:32px;right:18%;"></i>
-      <i class="ri-database-2-line text-gray-700/10 text-7xl absolute floating-icon"
-        style="animation: float9 21s infinite linear;bottom:24px;right:28%;"></i>
-      <i class="ri-code-s-slash-line text-gray-700/10 text-5xl absolute floating-icon"
-        style="animation: float10 29s infinite linear;top:50%;left:25%;"></i>
-    </div>
-    <style>
-      @keyframes float1 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
+    </section>
 
-        25% {
-          transform: translate(20px, 20px) rotate(90deg);
-        }
-
-        50% {
-          transform: translate(0, 40px) rotate(180deg);
-        }
-
-        75% {
-          transform: translate(-20px, 20px) rotate(270deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float2 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        33% {
-          transform: translate(-30px, 30px) rotate(120deg);
-        }
-
-        66% {
-          transform: translate(30px, -30px) rotate(240deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float3 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        50% {
-          transform: translate(25px, -25px) rotate(180deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float4 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        25% {
-          transform: translate(-15px, 15px) rotate(90deg);
-        }
-
-        50% {
-          transform: translate(-30px, 0) rotate(180deg);
-        }
-
-        75% {
-          transform: translate(-15px, -15px) rotate(270deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float5 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        33% {
-          transform: translate(20px, -20px) rotate(120deg);
-        }
-
-        66% {
-          transform: translate(-20px, -20px) rotate(240deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float6 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        50% {
-          transform: translate(-35px, 35px) rotate(180deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float7 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        25% {
-          transform: translate(25px, 25px) rotate(90deg);
-        }
-
-        50% {
-          transform: translate(50px, 0) rotate(180deg);
-        }
-
-        75% {
-          transform: translate(25px, -25px) rotate(270deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float8 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        33% {
-          transform: translate(-40px, 40px) rotate(120deg);
-        }
-
-        66% {
-          transform: translate(40px, -40px) rotate(240deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float9 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        50% {
-          transform: translate(30px, -30px) rotate(180deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      @keyframes float10 {
-        0% {
-          transform: translate(0, 0) rotate(0deg);
-        }
-
-        25% {
-          transform: translate(-20px, 20px) rotate(90deg);
-        }
-
-        50% {
-          transform: translate(-40px, 0) rotate(180deg);
-        }
-
-        75% {
-          transform: translate(-20px, -20px) rotate(270deg);
-        }
-
-        100% {
-          transform: translate(0, 0) rotate(360deg);
-        }
-      }
-
-      .floating-icon {
-        will-change: transform;
-      }
-    </style>
-    <div class="max-w-7xl mx-auto px-6">
-      <h2 class="text-3xl font-bold mb-16 text-center">Get in Touch</h2>
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
-        <div class="bg-gray-800 p-6 lg:p-8 rounded-lg shadow-sm border border-gray-700">
-          <form id="contactForm" class="space-y-4 lg:space-y-6">
-            <div>
-              <label class="block text-sm font-medium text-gray-300 mb-2">Name</label>
-              <input type="text"
-                class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded focus:outline-none focus:border-primary text-white"
-                required />
-            </div>
-            <div>
-              <label class="block text-sm font-medium text-gray-300 mb-2">Email</label>
-              <input type="email"
-                class="w-full px-4 py-2 bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded focus:outline-none focus:border-primary text-gray-900 dark:text-white"
-                required />
-            </div>
-            <div>
-              <label class="block text-sm font-medium text-gray-300 mb-2">Message</label>
-              <textarea
-                class="w-full px-4 py-2 bg-gray-700 border border-gray-600 rounded focus:outline-none focus:border-primary h-32 text-white"
-                required></textarea>
-            </div>
-            <button type="submit"
-              class="w-full bg-primary text-white px-6 py-3 !rounded-button font-medium hover:bg-primary/90 transition-colors cursor-pointer">
-              Send Message
-            </button>
-          </form>
-        </div>
-        <div class="bg-gray-800 p-6 lg:p-8 rounded-lg shadow-sm border border-gray-700">
-          <h3 class="text-xl font-semibold mb-4 lg:mb-6">Connect With Me</h3>
-          <div class="space-y-4 lg:space-y-6">
-            <div class="flex items-center">
-              <div class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg mr-4">
-                <i class="ri-mail-line text-primary"></i>
-              </div>
-              <div>
-                <div class="text-sm text-gray-500">Email</div>
-                <div class="font-medium">asherchiwashira@gmail.com</div>
-              </div>
-            </div>
-            <div class="flex items-center">
-              <div class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg mr-4">
-                <i class="ri-map-pin-line text-primary"></i>
-              </div>
-              <div>
-                <div class="text-sm text-gray-500">Location</div>
-                <div class="font-medium">Bulawayo, Zimbabwe</div>
-              </div>
-            </div>
-            <div class="flex items-center space-x-4 mt-6 lg:mt-8">
-              <a href="#"
-                class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg hover:bg-primary/20 transition-colors">
-                <i class="ri-linkedin-fill text-primary"></i>
-              </a>
-              <a href="#"
-                class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg hover:bg-primary/20 transition-colors">
-                <i class="ri-github-fill text-primary"></i>
-              </a>
-              <a href="#"
-                class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg hover:bg-primary/20 transition-colors">
-                <i class="ri-twitter-fill text-primary"></i>
-              </a>
-              <a href="#"
-                class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg hover:bg-primary/20 transition-colors">
-                <i class="ri-youtube-fill text-primary"></i>
-              </a>
-              <a href="#"
-                class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg hover:bg-primary/20 transition-colors">
-                <i class="ri-instagram-fill text-primary"></i>
-              </a>
-              <a href="#"
-                class="w-10 h-10 flex items-center justify-center bg-primary/10 rounded-lg hover:bg-primary/20 transition-colors">
-                <i class="ri-user-fill text-primary"></i>
-              </a>
-            </div>
+    <!-- Contact -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact reveal">
+          <h2>Let's build something useful.</h2>
+          <p>Open to conversations about new roles, collaborations and projects. The quickest way to reach me is
+            by email.</p>
+          <a class="mail" href="mailto:asherchiwashira@gmail.com">asherchiwashira@gmail.com</a>
+          <div class="btn-row">
+            <a class="btn primary" href="mailto:asherchiwashira@gmail.com?subject=Hello%20Asher">Send an email</a>
+            <a class="btn ghost" href="https://github.com/tkdzw" target="_blank" rel="noopener">GitHub
+              &#8599;</a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-  <section class="py-20 relative overflow-hidden">
-    <div
-      class="absolute inset-0 bg-[url('https://public.readdy.ai/ai/img_res/f86a648d08c1fbf60ca46068aae0f8b0.jpg')] bg-cover opacity-10">
-    </div>
-    <div class="max-w-7xl mx-auto px-6 relative">
-      <h2 class="text-3xl font-bold mb-16 text-center">Latest Blog Posts</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        <div class="bg-gray-800 rounded-lg p-6 border border-gray-700 hover:border-primary transition-colors">
-          <div class="text-primary mb-4">March 1, 2025</div>
-          <h3 class="text-xl font-semibold mb-3">
-            Building Scalable Microservices Architecture
-          </h3>
-          <p class="text-gray-400 mb-4">
-            Explore the best practices for designing and implementing
-            microservices architecture that can handle millions of requests.
-          </p>
-          <div class="flex items-center space-x-3">
-            <span class="px-3 py-1 bg-gray-700 rounded-full text-sm">Architecture</span>
-            <span class="px-3 py-1 bg-gray-700 rounded-full text-sm">Microservices</span>
-          </div>
-        </div>
-        <div class="bg-gray-800 rounded-lg p-6 border border-gray-700 hover:border-primary transition-colors">
-          <div class="text-primary mb-4">February 25, 2025</div>
-          <h3 class="text-xl font-semibold mb-3">
-            Advanced TypeScript Patterns for React
-          </h3>
-          <p class="text-gray-400 mb-4">
-            Deep dive into advanced TypeScript patterns and techniques to
-            build type-safe React applications.
-          </p>
-          <div class="flex items-center space-x-3">
-            <span class="px-3 py-1 bg-gray-700 rounded-full text-sm">TypeScript</span>
-            <span class="px-3 py-1 bg-gray-700 rounded-full text-sm">React</span>
-          </div>
-        </div>
-        <div class="bg-gray-800 rounded-lg p-6 border border-gray-700 hover:border-primary transition-colors">
-          <div class="text-primary mb-4">February 18, 2025</div>
-          <h3 class="text-xl font-semibold mb-3">
-            CI/CD Pipeline Optimization Tips
-          </h3>
-          <p class="text-gray-400 mb-4">
-            Learn how to optimize your CI/CD pipeline for faster deployments
-            and better development workflow.
-          </p>
-          <div class="flex items-center space-x-3">
-            <span class="px-3 py-1 bg-gray-700 rounded-full text-sm">DevOps</span>
-            <span class="px-3 py-1 bg-gray-700 rounded-full text-sm">CI/CD</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <footer class="py-8 border-t border-gray-200 dark:border-gray-800">
-    <div class="max-w-7xl mx-auto px-6 text-center text-gray-400">
-      © 2025 Asher T Chiwashira. All rights reserved.
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span class="foot-brand"><img src="./assets/imgs/logo.png" alt="AC monogram" width="22" height="22" />&copy; <span id="year">2026</span> Asher Takudzwa Chiwashira</span>
+      <span>Zimbabwe</span>
     </div>
   </footer>
+
   <script>
-    document
-      .getElementById("mobileMenuButton")
-      .addEventListener("click", function () {
-        const mobileMenu = document.getElementById("mobileMenu");
-        mobileMenu.classList.toggle("hidden");
+    (function () {
+      var btn = document.getElementById("menuBtn");
+      var links = document.getElementById("navLinks");
+      btn.addEventListener("click", function () {
+        var open = links.classList.toggle("open");
+        btn.setAttribute("aria-expanded", open);
       });
-    document.getElementById("themeToggle").addEventListener("click", function () {
-      if (localStorage.theme === "dark") {
-        localStorage.theme = "light";
-        document.documentElement.classList.remove("dark");
-      } else {
-        localStorage.theme = "dark";
-        document.documentElement.classList.add("dark");
+      links.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") {
+          links.classList.remove("open");
+          btn.setAttribute("aria-expanded", "false");
+        }
+      });
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      var items = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window)) {
+        items.forEach(function (el) { el.classList.add("in"); });
+        return;
       }
-    });
-    // Close mobile menu when clicking outside
-    document.addEventListener("click", function (event) {
-      const mobileMenu = document.getElementById("mobileMenu");
-      const mobileMenuButton = document.getElementById("mobileMenuButton");
-      if (
-        !mobileMenuButton.contains(event.target) &&
-        !mobileMenu.contains(event.target)
-      ) {
-        mobileMenu.classList.add("hidden");
-      }
-    });
-    // Close mobile menu when window is resized to larger screen
-    window.addEventListener("resize", function () {
-      if (window.innerWidth >= 768) {
-        // md breakpoint
-        document.getElementById("mobileMenu").classList.add("hidden");
-      }
-    });
-    document.getElementById("contactForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const formData = new FormData(e.target);
-      const data = Object.fromEntries(formData.entries());
-      console.log("Form submitted:", data);
-      const notification = document.createElement("div");
-      notification.className =
-        "fixed bottom-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg";
-      notification.textContent = "Message sent successfully!";
-      document.body.appendChild(notification);
-      setTimeout(() => {
-        notification.remove();
-      }, 3000);
-      e.target.reset();
-    });
-    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-      anchor.addEventListener("click", function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute("href")).scrollIntoView({
-          behavior: "smooth",
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
         });
-      });
-    });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { io.observe(el); });
+    })();
   </script>
 </body>
 
